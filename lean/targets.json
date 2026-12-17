@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011522-C6FB-ReverseSalemZygmundBoundForRandomPolynomialMaxima",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "918161d5ed818c60cf71d569809aa1258711faf0b192d2ace779ede153d7d2ab",
+      "source": {
+        "revision": "742ffa74745e24dba8aa014f0d9c566de64ad226",
+        "path": "README.md",
+        "sha256": "a7c7ee3125ff95a141c1e7076fa63be03f36010bd7d87ec869503317b63267ce",
+        "authors": [
+          "Raphaël Salem",
+          "Antoni Zygmund"
+        ],
+        "locator": "Chapter VI, section 1, printed page 301, equation (6.1.7) and the sentence immediately after it on the opposite inequality. The unit-coefficient case is singled out by the preceding sentence and footnote 2.",
+        "prior_credit": "Chung's running-maximum theorem led to Salem and Zygmund's one-sided comparison. Letwin and Sawhney establish a smaller lower envelope and thereby refute the reverse inequality in the unit-coefficient case."
+      },
+      "reading": {
+        "en": {
+          "statement": "For positive integers $n$, let\n\n$$\nM_n(t)=\\max_{x\\in[-1,1]}\\left|\\sum_{k=1}^{n}(-1)^{\\varepsilon_k(t)}x^k\\right|.\n$$\n\nWith all coefficient weights equal to one, Salem and Zygmund's equation (6.1.7) bounds the following normalized lower limit from above by $\\pi/\\sqrt{8}$. Does the reverse inequality hold for Lebesgue-almost every $t\\in(0,1)$?\n\n$$\n\\liminf_{n\\to\\infty}\\frac{M_n(t)}\n  {\\sqrt{(n+1)/\\log\\log(n+1)}}\\ge \\frac{\\pi}{\\sqrt{8}}.\n$$\n\nThe denominator uses $n+1$, the number of coefficients in the source's polynomial, and is evaluated for $n\\ge2$. Dropping the constant sign term changes the maximum by at most one and preserves this lower limit.",
+          "title": "Erdős Problem 524 and the reverse Salem–Zygmund bound for random polynomial maxima",
+          "value": "Formalizing the reverse inequality fixes the direction, constant and almost-everywhere quantifier of the historical question and allows its disproof to be checked."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，定义\n\n$$\nM_n(t)=\\max_{x\\in[-1,1]}\\left|\\sum_{k=1}^{n}(-1)^{\\varepsilon_k(t)}x^k\\right|.\n$$\n\n当系数权重全为一时，Salem 和 Zygmund 的式 (6.1.7) 给出下列归一化下极限的上界 $\\pi/\\sqrt{8}$。对勒贝格测度下几乎所有的 $t\\in(0,1)$，反向不等式是否成立？\n\n$$\n\\liminf_{n\\to\\infty}\\frac{M_n(t)}\n  {\\sqrt{(n+1)/\\log\\log(n+1)}}\\ge \\frac{\\pi}{\\sqrt{8}}.\n$$\n\n分母采用原文多项式的系数个数 $n+1$，在 $n\\ge2$ 时计算。省去常数符号项使最大模至多改变一，因此保留下极限。",
+          "title": "Erdős 第 524 题中随机多项式最大模的 Salem–Zygmund 反向界",
+          "value": "形式化反向不等式，固定原问的不等式方向、常数与几乎处处量词，使否证可以核验。"
+        }
+      }
+    }
+  }
 }
